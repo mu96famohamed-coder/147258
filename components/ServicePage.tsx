@@ -1,8 +1,8 @@
 import Link from 'next/link'
 import FAQSection from './FAQSection'
-import RichContent, { type RichBlock } from './RichContent'
+import RichContent from './RichContent'
 import { FAQSchema, ServiceSchema } from './SchemaMarkup'
-import { type Lang, t, site, getWaUrl } from '@/lib/i18n'
+import { type Lang, type RichBlock, t, site, getWaUrl } from '@/lib/i18n'
 
 export interface FAQItem {
   q: Record<string, string>

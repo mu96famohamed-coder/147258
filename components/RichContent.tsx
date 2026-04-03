@@ -1,4 +1,3 @@
-'use client'
 import React from 'react'
 import { type Lang, t } from '@/lib/i18n'
 
@@ -229,7 +228,7 @@ function TableBlock({ block, lang }: { block: Extract<RichBlock, {type:'table'}>
         <thead>
           <tr className="bg-navy-900">
             {block.headers.map((h, i) => (
-              <th key={i} className="text-left px-4 py-3 text-gold-400 text-xs font-bold uppercase tracking-wider">
+              <th key={i} className="text-start px-4 py-3 text-gold-400 text-xs font-bold uppercase tracking-wider">
                 {t(h, lang)}
               </th>
             ))}
